@@ -1,0 +1,31 @@
+﻿cenario;algoritmo;mape_pct;mdape_pct;r2
+Só área construída;Regressão linear múltipla;9,1;5,4;0,907
+Só área construída;Adaline;9,1;5,3;0,907
+Só área construída;k-NN;9,0;6,6;0,924
+Só área construída;Árvore de regressão;10,7;7,2;0,909
+Só área construída;Árvore de modelos M5;8,4;5,8;0,904
+Só área construída;MLP;8,2;5,0;0,903
+Só área construída;SVR;8,4;5,5;0,901
+Só área construída;Bagging;9,5;6,5;0,927
+Só área construída;Random Forest;10,1;6,5;0,922
+Só área construída;AdaBoost;10,7;8,3;0,905
+Só área construída;Gradient Boosting;9,4;6,3;0,921
+Só área construída;XGBoost;9,5;6,8;0,916
+Só área construída;Votação;8,0;5,2;0,915
+Só área construída;Stacking;9,1;5,4;0,901
+Só área construída;Custo por m² médio;7,4;5,0;0,909
+Quatro variáveis;Regressão linear múltipla;7,9;4,9;0,924
+Quatro variáveis;Adaline;8,0;5,4;0,924
+Quatro variáveis;k-NN;8,6;4,8;0,923
+Quatro variáveis;Árvore de regressão;9,7;6,4;0,905
+Quatro variáveis;Árvore de modelos M5;7,7;3,5;0,924
+Quatro variáveis;MLP;6,5;3,7;0,949
+Quatro variáveis;SVR;9,0;5,0;0,909
+Quatro variáveis;Bagging;7,6;5,1;0,93
+Quatro variáveis;Random Forest;7,9;4,9;0,924
+Quatro variáveis;AdaBoost;9,5;6,3;0,913
+Quatro variáveis;Gradient Boosting;7,6;5,1;0,924
+Quatro variáveis;XGBoost;8,7;5,1;0,922
+Quatro variáveis;Votação;7,1;4,2;0,941
+Quatro variáveis;Stacking;7,6;4,1;0,93
+Quatro variáveis;Custo por m² médio;7,4;5,0;0,909

@@ -43,6 +43,8 @@ dados/
   orcamentos.xlsx           as duas tabelas acima, em abas separadas
 planilhas/
   LPxxx-aaaa_Orcamento-padrao.xlsx   as 57 planilhas no modelo padronizado
+resultados/
+  metricas_algoritmos.csv   MAPE, MdAPE e R² dos 14 algoritmos e do custo por m² médio no TCC
 ```
 
 Os arquivos CSV usam ponto e vírgula como separador, vírgula como separador decimal e codificação UTF-8. Abrem direto no Excel em português.
@@ -72,6 +74,20 @@ Para cada orçamento, o custo (R$, na data-base, com BDI) de cada categoria de e
 ### `planilhas/`
 
 Cada orçamento transcrito para o mesmo modelo de planilha: código da EAP, código da composição, descrição, unidade, quantidade, custo unitário sem BDI, valor unitário com BDI, valor parcial e BDI da tarefa. O cabeçalho traz a base de preços, os encargos sociais, o BDI, a área construída e o valor divulgado pela CONDER. O texto do objeto no cabeçalho está limitado a 200 caracteres.
+
+### `resultados/metricas_algoritmos.csv`
+
+Desempenho, no TCC, de 14 algoritmos de regressão e do custo por m² médio na previsão do custo total dos 57 orçamentos. São os valores das Tabelas 8 e 9 do TCC. Para o cálculo, os custos foram corrigidos pelo INCC-DI até julho de 2026. A validação foi deixa-uma-licitação-de-fora (os dois lotes de uma mesma licitação saem juntos), com escolha dos hiperparâmetros por busca aninhada. Foram usados dois cenários de variáveis de entrada: só a área construída e quatro variáveis (área construída, número de escolas, regime de contratação e ano da data-base).
+
+| Coluna | Descrição |
+|---|---|
+| `cenario` | Só área construída ou quatro variáveis |
+| `algoritmo` | Nome do algoritmo; `Custo por m² médio` é a referência de comparação (custo médio por m² das obras de treino × área da obra testada) |
+| `mape_pct` | Erro percentual absoluto médio (%): média de \|custo previsto − custo real\| / custo real × 100 |
+| `mdape_pct` | Mediana do erro percentual absoluto (%): mediana de \|custo previsto − custo real\| / custo real × 100 |
+| `r2` | Coeficiente de determinação do custo total |
+
+As previsões obra a obra não estão no repositório, porque estão em valores corrigidos pelo INCC-DI.
 
 ## Como citar
 

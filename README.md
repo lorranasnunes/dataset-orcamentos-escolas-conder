@@ -10,7 +10,7 @@ O dataset foi construído no Trabalho de Conclusão de Curso *Estimativa de cust
 |---|---|
 | Orçamentos | 57 (de 55 licitações; duas licitações têm dois lotes) |
 | Escolas atendidas | 222 |
-| Tipo de obra | Construção de escolas, sem reforma de prédios existentes |
+| Tipo de obra | Construção ou ampliação de escolas (sem reforma) |
 | Data-base dos preços | março de 2021 a novembro de 2023 |
 | Regime de contratação | 53 tradicionais e 4 semi-integradas |
 | Custo por m² na data-base | R$ 2.905,96 a R$ 6.045,17 |
@@ -30,7 +30,7 @@ Os orçamentos são documentos públicos, publicados com os editais no portal de
 2. Destas, 93 tinham o orçamento-base publicado com o edital.
 3. Foram retiradas 3 licitações: duas de contratação integrada, sem anteprojeto publicado e, por isso, sem quadro de áreas, e uma que reúne obras viárias e uma escola no mesmo contrato, sem separar os custos de projetos e de administração.
 4. Restaram 92 orçamentos, separados pelo tipo de intervenção: 57 de construção sem reforma, 25 de construção com reforma e 10 só de reforma ou modernização.
-5. Este repositório traz os **57 orçamentos de construção sem reforma**. Nas obras com reforma, parte do custo paga serviços em prédios existentes, que não entram na área construída do edital.
+5. Este repositório traz os **57 orçamentos de construção sem reforma**. Nas obras com reforma, parte do custo paga serviços em prédios existentes, que não entram na área construída do edital. Foram considerados sem reforma os orçamentos cujo objeto principal é a construção ou a ampliação de escolas. Quando o edital incluía, no mesmo terreno, serviços em prédios existentes, o orçamento permaneceu nesse grupo e o custo desses serviços foi mantido no custo total (coluna "Reformas de existentes" em `custo_por_etapa_eap.csv`), mas a área desses serviços não foi somada à área construída.
 
 ## Arquivos
 
@@ -91,7 +91,7 @@ As previsões obra a obra não estão no repositório, porque estão em valores 
 
 ## Como citar
 
-NUNES, L. S. **Dataset de orçamentos-base de escolas públicas do estado da Bahia**: editais da CONDER, 2021 a 2023. GitHub, 2026. Base de dados. Disponível em: https://github.com/lorranasnunes/dataset-orcamentos-escolas-conder.
+NUNES, L. S. **Dataset de orçamentos-base de escolas públicas do estado da Bahia**: editais da CONDER de 2021 a 2024. GitHub, 2026. Base de dados. Disponível em: https://github.com/lorranasnunes/dataset-orcamentos-escolas-conder.
 
 NUNES, L. S. **Estimativa de custos de escolas públicas na Bahia**: construção de dataset e modelagem preditiva com machine learning. 2026. Trabalho de Conclusão de Curso (Bacharelado em Engenharia Civil) – Escola Politécnica, Universidade Federal da Bahia, Salvador, 2026.
 
